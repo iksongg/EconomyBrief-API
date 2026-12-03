@@ -1,114 +1,330 @@
 {
-  "generatedAt": "2026-12-02T17:17:47.780Z",
-  "count": 60,
+  "generatedAt": "2026-12-03T01:53:20.554Z",
+  "count": 59,
   "articles": [
+    {
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "JP모건 \"내년에도 인플레 충격 지속…연준 금리정책 딜레마\"",
+      "description": "연합인포맥스 보도",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1wVmlubnVxVzlXLWpNcG1qcWIyVFBaUGdxS2VYclo2VktWS0pVTDBzdlVIMUVuMjJoekNyVTUyWEVtMHB0VzYyZFhtTzBzZGpJeTRIY2ZHX0JyWlVnNGFwamhHcDZHdzZLbnRfTEs4Z20?oc=5",
+      "source": "연합인포맥스",
+      "pubDate": "Thu, 03 Dec 2026 01:46:23 GMT"
+    },
+    {
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "국채금리 5%·유가 상승에도 뉴욕증시 괜찮네…\"성장 기대\"",
+      "description": "머니투데이 보도",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0yVVhKb1ZnaU11VjRqaEgxXzl0OEpuaXdJc0lHLWJUSjh3LXV6YUtzOG1hd2ZHVmMzNUFSTVNGY2pqM1MxNEhIWlU4MFRfLTd3MGszajBjMi1vMVc5dkhPNWVoNnppSTcy0gFuQVVfeXFMT3ZwYmlQQkJVLTZ0Z192RXo0VUUwQ2s2TWxGWlBPbUF1WlVOUXd2MzVyclRPYVA0RER3TExLWmR4Mm5rQS1EOXdJOTBkRDdBU3FUZVVfT1RUbUxUZW9pN2w0bDA4WmlFbWI3MWZrLVE?oc=5",
+      "source": "머니투데이",
+      "pubDate": "Thu, 03 Dec 2026 01:41:56 GMT"
+    },
+    {
+      "category": "general",
+      "categoryLabel": "경제 일반",
+      "title": "농협중앙회·농협경제지주 2027년 정기 임원 인사",
+      "description": "동아일보 보도",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1MelEyN0ZoNi1NX1ZjaFZxWlRhRl9Oa2U1M21RVHcwaThuTU9USHdrV1g2MXJZLW9uZ09jVVQ4bWRjaFk1YlhFdnpZUHEwVjhsQk5oQnlMWHZGT3Brd1hzU2RMejhGZFFVQjVySHlRN29LSnhnTVHSAWZBVV95cUxPTnR4TUdTdXotYTNkNk1CdXVMeF9lV3NQcnUwQ3pBVEw5eVNwUWRLeGhKWWcxejkzWERuZWpReHVHWk1HYmx4LVVpdFRwc0lxd20tNVpuUnlEeHBySXpkaFUxQ1ZibkE?oc=5",
+      "source": "동아일보",
+      "pubDate": "Thu, 03 Dec 2026 01:41:48 GMT"
+    },
     {
       "category": "semiconductor",
       "categoryLabel": "반도체",
-      "title": "美국무 \"반도체 中 유입 책임소재 규명해야…재발방지 중요\"",
-      "description": "연합뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlX1paSTFPSVFiTm1xZnhSMWFkSzIzbWg3ck8wTUE5dFA5Sk1JN2J0aXpqcGlHRWlWUWR6VVk0WGRnTDN4Z2pmSHBZMUtrRUdFcDI3WlU4cDRfU2PSAWBBVV95cUxOX2c0bE9ORXdRNGdWTWRkTTVGTEZSamEzWU9VOFBMZFpaU1VGYjhROElnVzhYV0JSOE5US3BGbm8yWTZwN0Z3R01KQzBkdXJpejNqT3lvb1NBQ1VfSndmZGs?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Wed, 02 Dec 2026 16:33:13 GMT"
+      "title": "원자력연, 요르단에 전력반도체 소재 생산기술 수출",
+      "description": "뉴시스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BRklNeEVhZFpJR3JkSl8zbE53bXZ1N3dHYm1BS3RLTDNSalRISWpJcGtYOV9rbC1PTVE4WHVwVTZyV01KRXp1MnpWSktLTWpLQnJadnRmblhqN3BpdEZfa9IBeEFVX3lxTE1QbUcwRXRTOG5pZ2c3SXVHS2s4cGdjVmJrMWdnVVN3ZDkxZk9XcXBIQnZLQ0NrY3dDYlhSdEdTRjRyYVQ5eXQxYUU2dmVzbFFxWjR1SWt4UTdkLUhjTDhwNUZSZjR3MjNaUFFEWHJ0RnRBVDN1Uzdxdw?oc=5",
+      "source": "뉴시스",
+      "pubDate": "Thu, 03 Dec 2026 01:38:50 GMT"
     },
     {
-      "category": "exchange-rate",
-      "categoryLabel": "환율",
-      "title": "美-日 재무 수장, 3일 밤 온라인 회담…5개월 만 환율 공조 기대감",
-      "description": "연합인포맥스 보도",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lSjdJYUowaXlXNUMwRHB1YWFVOE1fVk1jRmxTMXpuOXZDLVdfSXprUlF0dnVLSzFWMkFzZTdPTWpuZ1VFdUpvTThrNkdYMWtPaXB6Tk40OFdtY2hLc1FOdmJTaWR6NFh4U3VtY3hUZGY?oc=5",
-      "source": "연합인포맥스",
-      "pubDate": "Wed, 02 Dec 2026 16:02:04 GMT"
-    },
-    {
-      "category": "general",
-      "categoryLabel": "경제 일반",
-      "title": "루비오 국무장관 “대이란 경제 압박 효과…현시점 군사 행동 불필요”",
-      "description": "VOA 한국어 홈페이지 보도",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5sbjBrVjRUdG1UZmVPTDk5SDJjOHlWcnRRcXlkbkJyOFNmN096V0xRZkpwMU1DeXNUSjRtQ3RsT1pMeXhhMW0wcVhoU2RPS3dYb3NBeXpTSDNkdUhPcmg00gFiQVVfeXFMTm9BYlpMT1lBczZUemVUWmJnaTB4NXl4SUxUY081X0pHTUtiRkJfWGJBT0lVdXN5SW1sQXpPZERDOXFVTTVFdldLN3NxTV9uSnNTVGpOMnZrS2diUnh2VUx4WlE?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "pubDate": "Wed, 02 Dec 2026 16:01:24 GMT"
+      "category": "semiconductor",
+      "categoryLabel": "반도체",
+      "title": "반도체發 경제성장에도…中企 내년 경기 ‘제한적 회복’",
+      "description": "매일일보 보도",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DZlRISDRjcy1wd2RSeDd5OGFxQlVPREpTWFpMMXpidGlPSFpqXzBqMmtFX3NwSjAtNGdhYzFJQk1NeEZiWXdXcF9vZ09CczhBTE5tTEhIT3luZEtCZzVLcUk5QnA?oc=5",
+      "source": "매일일보",
+      "pubDate": "Thu, 03 Dec 2026 01:38:28 GMT"
     },
     {
       "category": "general",
       "categoryLabel": "경제 일반",
-      "title": "미 전문가들 “북한, 러시아로 안보 확보하고 중국에 경제지원 기대”",
-      "description": "VOA 한국어 홈페이지 보도",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUG1iMTNiVGN4ZDk1enpEMGNpOXhadEk5bkpxVVVrRE5jYVVfRkxuRk9WU3hPSHB1TUVBcXdSZEJiVUxBWWJVaFQwU000NWswZDJ2Q3d2RXcxeEswOUJ6UDQyUTgxRk9HbzdBbWR6ek1jUU9vUmJWLUc0TkszS2ZiQkZsQ01QODVidDN4SnIzUlctZ9IBlAFBVV95cUxNZzEtazh0ZVVVLWJoRWhwbDJqMnA4RkROS1VBa3pXb0tyNHBOcmlhT2NjVnh5UDNTNlZXMHNrbmxEdUJQSWs5WHJGMElmeFFTeFVucHNVclpUdmpKY0NJX254VjlvREQzakVxQzZ5UFpub3ZxZGhKTE9EUGV2dlVXRmUtTWJnajZLejdKaWRBTVRseWtf?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "pubDate": "Wed, 02 Dec 2026 15:54:05 GMT"
+      "title": "\"北 김정은 방중, 정권 공고화·경제발전 中 경험 배우려는 것”",
+      "description": "뉴시스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VSmo3cUtZNlpVejdFMXROQW1fcXRkRlFnb1FRQzdqWTFIb0xXQUQyY1ZFQlE3T1FkeXE1blJyTWt4d0RxY1BJY1FaMXZnbktwV283NHdfbTBzNTlHcW9ENdIBeEFVX3lxTFBxTnk5UDBYSnhpaHU1UDNySXNvRVROVVczNUtjWXBVenB6emVfYmJHNmRNNExWV01FQmt4LWN4d0JHZnlYcHBWN1RVTVRKNTRhYW1rZjFoUEdIUGRGU2lBU1doTEpITlhFXzFfZzdMYjgtTUNIbHB0eg?oc=5",
+      "source": "뉴시스",
+      "pubDate": "Thu, 03 Dec 2026 01:36:56 GMT"
+    },
+    {
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "한양증권, 매도증권 담보융자 이자율 연 9.0%→4.9% 인하",
+      "description": "마켓인 보도",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LT2VZcnVjLW1RUG5WNzFKZkZmaVdQeWlSUVdBTlBrM3B0WER5b1JDRXZwN3ZhaUMxRUVoMEhOZEQ1Zzh2NU9mSHlrY0ppaV9HRHJYZ2xTS0RoakNMNTJDQjdLNEdkd0YzOEVCbHV1VmlIZVE?oc=5",
+      "source": "마켓인",
+      "pubDate": "Thu, 03 Dec 2026 01:28:52 GMT"
+    },
+    {
+      "category": "semiconductor",
+      "categoryLabel": "반도체",
+      "title": "SK하이닉스 앞 ‘용인반도체클러스터 라온프라이빗 파크원’",
+      "description": "한국경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lUGMzUW5WcW1MVGNWWk14OFowclhib1VTU3k0U3hTeDRJQ2FRRUdRUkhnZm1OTWJ4YlZyWDZYMnAyVHZCRTFJTmxPQk5mbndfZVRpVlpSTmh1dw?oc=5",
+      "source": "한국경제",
+      "pubDate": "Thu, 03 Dec 2026 01:27:54 GMT"
+    },
+    {
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "수자원공사, AI로 공공갈등 사전 예방 나선다",
+      "description": "핀포인트뉴스 보도",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE42ejlMbmhFZXZkSTNLYVhnV3FMeDVpZFpNU3VXUy1WR2NLRWUySGIydmUydUpROEt6ODVhR29pUUlCdTZXZlBwYjVtWlNTVUVZTWdzSFBvemdyRUN2UDUwdWJmcXBkMmdkMU9lMlg2QUNGT1k?oc=5",
+      "source": "핀포인트뉴스",
+      "pubDate": "Thu, 03 Dec 2026 01:21:49 GMT"
+    },
+    {
+      "category": "general",
+      "categoryLabel": "경제 일반",
+      "title": "양구군, 반값여행으로 생활인구 확대·지역경제 활성화",
+      "description": "YTN 보도",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zdi1FZWctN0ZwZ0ZxcVJsWGZLOTM3WGNPYjZCczRrak9UX1EzUHkydERNTDRGU0dHa2hDaWlFMzcwckV3LTlFaUpEYXJhSlM3TnM5cWpwalpjVDRqUlE?oc=5",
+      "source": "YTN",
+      "pubDate": "Thu, 03 Dec 2026 01:14:00 GMT"
+    },
+    {
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "접경지에 ‘AI 데이터센터’ 날개 단다…파주시, 평화경제특구 1호 지정 총력전",
+      "description": "녹색경제신문 보도",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rM3h2Vm9DcHpDWldFTmJ5a0Itd2Z5eWk1OUQ2MzJweERBZFZkV0tDekRLdG1wMXY3MjBubkJmMWdwbW8tbFF1Z0RwM3VQMUhscmIwNllMQU1FNnNMeVdUQjlOcUdxRW1G?oc=5",
+      "source": "녹색경제신문",
+      "pubDate": "Thu, 03 Dec 2026 01:11:45 GMT"
+    },
+    {
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "美 경제 'AI 엔진' 식나…월가 \"내년 성장 둔화, 금리 더 오른다\"",
+      "description": "한국경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WY05DaWlEaTFDQ291dDdLNW9wdkNFNjBmRmg3b3RTbU83WWFzdVlqSDU5akJ5VkFBRGxJel9zcS1BZWlYY1pnMEZ5b3dsU3IwamVQT0pQb0tYdw?oc=5",
+      "source": "한국경제",
+      "pubDate": "Thu, 03 Dec 2026 01:08:24 GMT"
+    },
+    {
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "한양증권, 매도증권 담보융자 금리 연 9.0%→4.9% 인하",
+      "description": "뉴스핌 보도",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjS201UVJpZ2l5c29xbUo3NUtwRk5ybjdCQTdCQzVUNlRyNW9pYWtxQ0VMTGdSelpOb2J3M29DRHBwVWZieGd2QkRuWnBrd0Q3S0w4MzViLWNZSHZs?oc=5",
+      "source": "뉴스핌",
+      "pubDate": "Thu, 03 Dec 2026 01:07:00 GMT"
     },
     {
       "category": "realestate",
       "categoryLabel": "부동산",
-      "title": "[뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
+      "title": "신영에셋 \"내년 상업용부동산 거래 26조∼33조원…올해 수준\"",
+      "description": "연합뉴스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15SWhReHBsQ3BzMnEwaWRTMml6S1BIck5xVjJpcG1LY05Qa3V0VzNmcnh2VThfNkwtcXpUdTBMZDZpQ3U3QXg5bzBqeVRjNUlRekhmbU5nREluTkHSAWBBVV95cUxQMmlNeFJQTW5LVjZ6aW9zYThWWTlDXzd3bFBIYnhVSVhfTFVaanFDd3pMekt6MElkSVhOLTJXVU1TZGwtM2xOaXhOTU1RcG5ScDAxa3BNYU8tYlJrSUtINGE?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Thu, 03 Dec 2026 01:05:03 GMT"
+    },
+    {
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "벤츠, 메타와 손잡고 차량에 AI 글래스 연동한다",
+      "description": "더팩트 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fNUFkUEhfNEVCTFdhY2E1V2xoN1ByWlpQN1RpSUtOV0RNT2R3dkIyVjgzbXBTQ1dmYldhRXQxYVA4T2R6ZE9QZDA2YVdOSGF5cWtQVExndmEyd9IBVEFVX3lxTE50TVM1cFpFRWJLaVNSNkJkaWNXOXd1eU5Tbk42SDQ3dHVtaC12R3RQRGtDamdsVnlET084aFRNSkVSSDZoUFJqZTBoa1dWUVFfeGVXTg?oc=5",
+      "source": "더팩트",
+      "pubDate": "Thu, 03 Dec 2026 01:01:15 GMT"
+    },
+    {
+      "category": "exchange-rate",
+      "categoryLabel": "환율",
+      "title": "[신윤우의 외환분석] 체포된 환율의 제자리걸음",
+      "description": "연합인포맥스 보도",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5JLThBeTJYdnh5RUxOTkZudmo4R2lYSjRpTGd4amJVaHVVa1JfSVhiMXpZdk5TNUpLWTZVR0Rsc2pGc2lDMFR2dFpjQXNrcGtRVUhlVXY5Yzh3RnVFOHlRSEVGQnlqRzVkOGlRNm96Rk0?oc=5",
+      "source": "연합인포맥스",
+      "pubDate": "Thu, 03 Dec 2026 00:59:50 GMT"
+    },
+    {
+      "category": "realestate",
+      "categoryLabel": "부동산",
+      "title": "신영에셋 “오피스부터 데이터센터까지…내년 상업용 부동산 투자 차별화”",
+      "description": "매일경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lajVHVUViekpEU3ZITnZXY2hlYklVcWFqVHRYZGFNYVZfSEY3RE1NNnFwaUVPM1VXNTVSR2dSU2JzeV9Ud2JEQTNURllYR2V1Vnc5WWhIc1k4MEYtNFFiZW93?oc=5",
+      "source": "매일경제",
+      "pubDate": "Thu, 03 Dec 2026 00:53:00 GMT"
+    },
+    {
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "한양증권, 매도증권 담보융자 금리 연 4.9%로 인하…업계 최저 수준",
+      "description": "전자신문 보도",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE40U0VuZjFpbHQ0eDR3MktmUF9xMVZqemIzTDVDX3ZJZWxfWGlsM3FUVHVyeW1uQWhwOWVXNmVRaTlBblVvc2VnQzJEcmhEdw?oc=5",
+      "source": "전자신문",
+      "pubDate": "Thu, 03 Dec 2026 00:46:29 GMT"
+    },
+    {
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "\"11월 주가하락, AI성장 구조적 붕괴아냐…금리·유동성에 주목해야\"",
+      "description": "연합뉴스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zdzhYWEhETk9vWTFVN25scGEwTmRwQURXNnhkamp2ZGM4V2ZqQmtLejV6R2d5LXgwMjBZVURBVWJyaEsyVEpsZzJTOEZSTlhRdTRFbkpqUUtRVFXSAWBBVV95cUxPNnF4U29HYjluMm94M3ZZNVh6dzdUc1RkZHZPNWM4X2ZBeFJ0NTFDUHZfV2txbWdPVlZhUnVRakNaYm1qS1ljeDRJeXQwMlBmNm9mRk5icGVuZ0N6M0RUUTU?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Thu, 03 Dec 2026 00:43:26 GMT"
+    },
+    {
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "중금리대출 금리 구간별 인센티브 차등화 추진…저축은행 우선 도입",
+      "description": "연합인포맥스 보도",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zeHRIdnBwMDkzSS1pdmZkeWlGUUk3U01McjlKSi1MNTlSRmFhR2JvNzRHWnQ3b2lDeWc4M3NFbWJTUGgtRERLVXFvTk5HLUlTN2tLbU9DWWdWbUVCQnN5OXFYRWRtT0RXZGI1M1Fyb1I?oc=5",
+      "source": "연합인포맥스",
+      "pubDate": "Thu, 03 Dec 2026 00:40:41 GMT"
+    },
+    {
+      "category": "general",
+      "categoryLabel": "경제 일반",
+      "title": "경제 발전 의지 보인 김정은, 중국 개발 성과 둘러보고 갔다",
+      "description": "마켓인 보도",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DOUIyRmtfTmw5aU1ZckV4d0pHRUE0d1MtM1Y3THhVTGg2N1NUMGo0R3pkQVpxaU5HRk1qWTd1Sl9aVlNieW54TWNxVFAxU01aVHpucDJoU0VVeGItd2RpMWdhRU5LSHp3VGYtZHF5ZC1yWkE?oc=5",
+      "source": "마켓인",
+      "pubDate": "Thu, 03 Dec 2026 00:36:13 GMT"
+    },
+    {
+      "category": "realestate",
+      "categoryLabel": "부동산",
+      "title": "10년 만에 씨마른 서울 전세…무주택자는 어디로",
+      "description": "한국경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmMzZrTnJ4SVhrV19hUmhZb3BkaXlsU0IwNmsxZVNaUDZwZ1U5TlNGM2hWMDNpQlVtQ1hGdXhCVzZLSG5wOThSV3hHY1h6TlNUNDNqQmVRRE1UUQ?oc=5",
+      "source": "한국경제",
+      "pubDate": "Thu, 03 Dec 2026 00:24:44 GMT"
+    },
+    {
+      "category": "realestate",
+      "categoryLabel": "부동산",
+      "title": "신영에셋 \"내년 상업용부동산 거래액 최대 33조…올해와 비슷\"",
+      "description": "뉴스1 보도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zME1FRksxdVNsekFDZXFPTTlBaEhsTVFHckwwN0N1RHpoWHc4VmxfVUNVRWVQc1RaOUxSY3VGbXV2X3V0U3dKTnRRTGE3bnlEQWdFdGlVUEJ0Y2M?oc=5",
+      "source": "뉴스1",
+      "pubDate": "Thu, 03 Dec 2026 00:22:53 GMT"
+    },
+    {
+      "category": "semiconductor",
+      "categoryLabel": "반도체",
+      "title": "한투證 “OCI, SK실트론과 공급 계약…중장기 반도체 소재 실적 개선 기대”",
+      "description": "Chosunbiz 보도",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTVpQOWkzNUNmZUNiY2hFRzI3TU1udF8tMGpRTlJBVHZfMkhoTGxxRnhuUVZFeHJtd2hvSjg3WnNFQTZfVjhvUlRvazVMNWt4QndZWG01SUJTQVFRWjUxTE5TT1ltenhMdGFLelNNVEtCejVYYmhTV1BacHNiaHY3S1hOeklkLWI00gGcAUFVX3lxTE1SUHVzc1lEeWRzS0d2VnEzOVZta25XNnRKMWtyV05vcFJScEFlRWpINDNWeTZfN1Z4TnRYdWh2VXpNci1UbmktMVd3czdZWVZuaC1kVDJUVnZkVEZqTjFuSGVuRHo0NTZyMXo3SWN6dUZpX1phMEJ6Y2hwTFRKdXoxYXZKTmtHSlhSMHQzRVgxVWZ3TldNRTMxc2JmcA?oc=5",
+      "source": "Chosunbiz",
+      "pubDate": "Wed, 02 Dec 2026 23:53:00 GMT"
+    },
+    {
+      "category": "exchange-rate",
+      "categoryLabel": "환율",
+      "title": "엔화 달러당 161엔대 '털썩'…원엔 환율은 19년만에 최저치로",
+      "description": "한국경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RazhsY1BYZ2hFRFJRV1RLUnR3V0gtZmlrd01pdE5NQkQ3MUlpdjJqLV9WTVdMN3EzbFNIaS1fdkJzQ241Zy1GQl9jT0t3RGkyakhjdWV6MkxPQQ?oc=5",
+      "source": "한국경제",
+      "pubDate": "Wed, 02 Dec 2026 23:45:22 GMT"
+    },
+    {
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "ECB 차기 지도부, AI발 경제 재편 예고…물가·고용은 '미지수'",
+      "description": "이데일리 보도",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV0dzUE40NlRDUnJQcERacWxobXl3cElKYVFiSGFxNmZDa0ptZWgzNUlXMWZHYjI1TS05S0k2TFFtWXBmNVNzdjJMbDFqaEx3TWF4WmlFMmZfNngxX1lVMWhzTXNwTTBRZEFCT0xQaEFxM09kTWQ2ZzN2UUQ1RG5VUg?oc=5",
+      "source": "이데일리",
+      "pubDate": "Wed, 02 Dec 2026 22:49:57 GMT"
+    },
+    {
+      "category": "semiconductor",
+      "categoryLabel": "반도체",
+      "title": "SK하이닉스, 반도체 회사 모르는 사람 있나…'반도체' 상표 출원 왜?",
+      "description": "파이낸셜뉴스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9EV0ZlVW1zYkFjSlJFVjl2TUJ5bkhzMzBIV2k5M2ZZakxWdi0tWnRqbUNHdllWQkozOTg3N3UtWExoSHZ1ejE0YnVBNVNrRnotRV9yQ05lOVVBUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "pubDate": "Wed, 02 Dec 2026 22:31:07 GMT"
+    },
+    {
+      "category": "general",
+      "categoryLabel": "경제 일반",
+      "title": "\"육사 없애면 쿠데타 막나\"…1.5조짜리 사관학교 통합 논란 [전선의 손익계산서]",
+      "description": "한국경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QVDI4N3B1ZUVNVnA3QmhpZnl5SV9ZRHNtM0JKR3dxdXdzNUExNDNRYk94TTdaTGFYYkY3MlY4TTlmbXhBa3otdEwwRnJuaFJoWi1VMnZ1WWZjQQ?oc=5",
+      "source": "한국경제",
+      "pubDate": "Wed, 02 Dec 2026 22:00:07 GMT"
+    },
+    {
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "[경제인사이드] ‘디지털 통신비’ 10만원 훌쩍… OTT·AI 구독료 잡기 ‘총력전’",
+      "description": "천지일보 보도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YMzJuS0tlQnhMaVVBQ3oybWxiTEtSakJsMHVlMTlCLXZaOFc1dUVTMHFOSmQzU0pTOFJUMWxMMDNOYVU3RG9LZkwyTFJyWlM0VWFZS2pTVlRZMnpFNUkxTDhtYy15YmdWVlE?oc=5",
+      "source": "천지일보",
+      "pubDate": "Wed, 02 Dec 2026 22:00:00 GMT"
+    },
+    {
+      "category": "general",
+      "categoryLabel": "경제 일반",
+      "title": "美, 대이란 경제압박 강화 방침…\"현시점서 군사행동 필요없어\"",
+      "description": "연합뉴스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yU2hzZm9hdXg0MXJJNW1QZGVoLUxuVUxhejJBSEVaUGpDRnlGVkhQX1ItNENrSlZFTTBYcHlWbHBoWklHUTRWYTJEdlNiVjZNV2M4b2lpbGZDaFXSAWBBVV95cUxOZHl5MjFLZGVUTXBzVllNTHppYkxyVGx3NUpCblA5ZGZTbTZ6LWNQTmRsVmptN0JVNW83SzRDck9ySERhbjUzTm10TF8wTmhNcXd6N0lBdk9WRkVqY0ZXM0E?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Wed, 02 Dec 2026 21:43:00 GMT"
+    },
+    {
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "[오늘의 경제뉴스] '보안강자' 삼성SDS 자회사 마저…AI 해킹에 구멍 뚫린 보안 방어선",
+      "description": "뉴스버스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5sNVozb3FHUi12THJPU2ctek5xLUMyOXVPcEpUZFJtbk9Tcmw4SUUwXzYwUkk1Zk1ONlpJWjIyeVVaSUFQVndSRE1QV1BrMUdPd0hGTGJHN2Z4T2NKUTc1b3Rub1ZuMjBrWWc?oc=5",
+      "source": "뉴스버스",
+      "pubDate": "Wed, 02 Dec 2026 21:20:33 GMT"
+    },
+    {
+      "category": "exchange-rate",
+      "categoryLabel": "환율",
+      "title": "[아주초대석] 윤경수 한은 수석이코노미스트 겸 경제연구원장 내년 환율 하향 안정 가능성 커…외국인 매도 셀 코리아로 보기 어려워",
+      "description": "아주경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tbzFqUGhsS2tEa1F6Q01pcUQyNlpfa3hQR1JCeGkwWWIzRkVXUVpIZkRIQzN5bTIxZnFnNlFpZzE2ck9ZZWs4TEg1aThiNWt5THdQQ1dCYWxCZ9IBWEFVX3lxTFByd05Md0FfWGdaazZQdlJxQWp5anNkOWctRFVmd05wcWg3bGV5YlV1dC13cnB0VmhqSndZaXRyUlhRenV1RlI1YXRIejVpdWk0cE45NmtoVTA?oc=5",
+      "source": "아주경제",
+      "pubDate": "Wed, 02 Dec 2026 20:00:00 GMT"
+    },
+    {
+      "category": "semiconductor",
+      "categoryLabel": "반도체",
+      "title": "‘반도체 기술유출 가담 혐의’ 로펌 대표변호사 구속",
+      "description": "동아일보 보도",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0NDhYNEhMcGJVdmItNXhQcU9sb050ZVY5ZHJvd0laSTRzeldZU092RHp4S2tfYTRXMlpuMVhhckFuTWJ1b21rZy1PRjFtLWRsVGhRX0F5ZUdGOUdmRzNuNVFjSGZwOG5XM1UyZHJQTVVPMG1BamfSAWZBVV95cUxQanIyejYyOElRWkRZeGUwMzkxNjhlaThCVFRQdl91cVN3TmZVZlA3aEVLbG9aN2s4bnowbW9MclBiOTBBZm5vaWtCZnFjbUdaa2sxWUdacEd4Mm1aWVp1NHJYWWlOVEE?oc=5",
+      "source": "동아일보",
+      "pubDate": "Wed, 02 Dec 2026 19:30:00 GMT"
+    },
+    {
+      "category": "exchange-rate",
+      "categoryLabel": "환율",
+      "title": "[뉴스 동서남북] \"북한 물가·환율 급등은 임금 인상에 따른 통화량 증가 탓\"",
+      "description": "VOA 한국어 홈페이지 보도",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yTFB5cGxLZ3JBeVBqV0NZaFNaOTBFSkxMcENTYXRWVFdpX21ZcUpBZVQtSHhkOGpRWGlqMzBRVDF0WmxMS1U3M1V6UEVzQWhWRTJYQVJzYlpTWHFQVGkxNDlLMkhKbkRDbGfSAWxBVV95cUxNcEQyekY3TkdYZ1V1aWFucEI1OEJkQ3RkbmNMcEJhNzB0bDBqMElGNUhoQWtvNm1MaklWT1VGTlYzZnY2TXJaemdDaEFQX0IzNVlLcVI3b2tfLThtck4tMVdkQTNBeGkxRlBNT2M?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "pubDate": "Wed, 02 Dec 2026 18:23:42 GMT"
+    },
+    {
+      "category": "realestate",
+      "categoryLabel": "부동산",
+      "title": "18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
       "description": "조선일보 보도",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5Ta1B2WWJPNXRXLUxOLTVSMERKMzdnemh3REZHbGVrNGM5bEZUblNVYTQ4X0xqU2dsbzlPUV90eE5mLUpwSHJTcGc3TVVfbDZKOXlVS3hiemdDV25WZHFFVi02SXdnT2ZDVVJRUXR1QWozRThsVk9wckEtVDU5dVFkc0pDRXNPaDZDQmxB?oc=5",
       "source": "조선일보",
       "pubDate": "Wed, 02 Dec 2026 15:50:00 GMT"
     },
     {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "씨티그룹, 12월에 이어 1월에도 연준 금리 인상 전망",
-      "description": "Investing.com 한국어 보도",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1nbElxWGtmNzJ6NlM5aXdhdnRUc2UtWl8tRWFENmlYZlRBZmstb2pYaXJ3dlZBTE9LU1BFZmZNQVFZUVJ1bm56dktHTThOOUc0dDBmb0JYMkctdHZIVXBmZ0xQWVBvbWxRa0RpaGtMMWM?oc=5",
-      "source": "Investing.com 한국어",
-      "pubDate": "Wed, 02 Dec 2026 15:45:00 GMT"
-    },
-    {
-      "category": "general",
-      "categoryLabel": "경제 일반",
-      "title": "박정수·정웅태 ‘서강경제대상’",
-      "description": "조선일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWm5qNi1jNVp5cElfUE54T0lBdFV3Ymp0TEdMRmhWZEE1R2t3UnVhSWV0NGdJczNqM2FWTXRaYU5VZVIyMEVwTU1reEVCNFNKXzNJR3hiODZicC1QT0xMZTcyUWlUalh5VTZBZnRWRkNxZXFnNmY4WlZiS3RsNGZQZG1LQXBHY0JEQi1DSVNPYmU?oc=5",
-      "source": "조선일보",
-      "pubDate": "Wed, 02 Dec 2026 15:43:00 GMT"
-    },
-    {
       "category": "semiconductor",
       "categoryLabel": "반도체",
-      "title": "\"기존 장비 수리·유지 보수까지 규제\" 美, 中 반도체 산업 명줄 끊기 나서",
-      "description": "조선일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNazhpeGE2UGRzVjNwbUlzcTlBYkJJMDd6ZjVnUTViZmlJbi1UN3dBMjl4QmlKRGlfQVhWUlFjTmEwY29QN00tTkhBaTdiUTlvUDRiV2VrSFJoUU5fOGpuQUV4cTFBaTZiZnF4OWRVSEx3V0RwckFYOTNFOF9KWldxclptSQ?oc=5",
-      "source": "조선일보",
-      "pubDate": "Wed, 02 Dec 2026 15:34:00 GMT"
-    },
-    {
-      "category": "semiconductor",
-      "categoryLabel": "반도체",
-      "title": "'삼성 자회사 반도체 기술유출 가담' 혐의 변호사 구속…\"증거인멸 염려\"",
-      "description": "뉴시스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9PR3hqdFRTS0RtclNLcTBVTVowYlZ2Y2VMaXR5QWFNNm1GUTA2bDRFdzRkNUw4eFBVeXBVdnc0WWpIUmMzSksxOE4weVlCdERjRUJvb19KX3JuY0F4T3NZMNIBeEFVX3lxTE15RFhuWXdaRUpEZEJFbjVNWnJIekZTQ2c4Z0hlc0lZVHZQSkF2dGRPdFNPS3pzLTVkN3BONnp1R1F2ZmtSRC13LVZ4UGJVdDFmUi1vZ0VpYl9MMU0wbGlrb3NCN0NGZ25hZ055Z2JHTjdIYWV5WmRScg?oc=5",
-      "source": "뉴시스",
-      "pubDate": "Wed, 02 Dec 2026 13:30:24 GMT"
-    },
-    {
-      "category": "semiconductor",
-      "categoryLabel": "반도체",
-      "title": "'반도체기술 유출 가담' 로펌 대표변호사 구속…\"증거인멸 염려\"",
-      "description": "연합뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52aEtZMGZuQTRRNVZZTzY2Znp0Ujh0ZEs1NjNrdy1PcWRiZ1BNQmRlbHlhZ2s2czh4T3UxSS1qb1ljbE5ETUJjWUZUanVTWENrN1lFMTdPRHpCejTSAWBBVV95cUxOT2RIdjRVTllLM3JHdk1obDNGeUg4R0xvSm9NTl96NktObW9WWGRNY0c5TnlOdHZ1cTIzUkxKMlFMUUtpdVFHZ1ZiMmRmcmprVGg3SmY4MjBpNHg2dFVrNXE?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Wed, 02 Dec 2026 13:29:57 GMT"
-    },
-    {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "중부발전, 협력사 입찰정보 AI 매칭 플랫폼 선봬",
-      "description": "천지일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pVFU5T0VnVVF5M2VHMWYwUDJBbTgxaXhRTGxSV2NWdnlXdUhQSXNuTEdTM2NZVXRKWW9YMjlFZHR1aXYzN3dyMUhiUGJPQktMUnF1SXdlaVhIdXllRktncTBFWkVhamZJNXc?oc=5",
-      "source": "천지일보",
-      "pubDate": "Wed, 02 Dec 2026 13:22:52 GMT"
-    },
-    {
-      "category": "general",
-      "categoryLabel": "경제 일반",
-      "title": "친교 외교 마친 김정은…경제 개방 거점 텐진 방문",
-      "description": "연합뉴스TV 보도",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrMjVON0ZEQ3VXVDBvVGREQkNzNTNxMFlfSWpUVm5kNWVhZjZXekxIRzdac0piNk1lZ04ySVJHSk5BNE81N2JPQk9kZWR6dHRBX0hPajRBcE5UYTFWYUhNNlI0eWQwc2s?oc=5",
-      "source": "연합뉴스TV",
-      "pubDate": "Wed, 02 Dec 2026 11:47:00 GMT"
+      "title": "‘삼성 자회사 반도체 기술 유출’ 가담한 로펌 대표변호사 구속",
+      "description": "법률신문 보도",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QeUdiXzlWdkpCbTlfQk9na2hxUG11LTFKdVBmaXlMeFlNdC1ldE5yOG9SRGx5UFltTWhRQ1pOYVdZc0hqVGRQZ3dlT1lGQVViZDJsNUtrN1dsTjZVcnJsaHZwOGdpWmZ3SUtLa2xn0gFyQVVfeXFMTVBXb3RIUWxnSTc3Q2RrV2gtUzNPblRNS3RrYmx0TFZUREtBTWIyOUtFYzFFRHZzSm5xNndVME9KRjkxR2pRME1WaXlzM0Q4aFpKYmx1amJTbG4yVFRaQlN5R085bXFyV1FxNmR6LVA4NVpB?oc=5",
+      "source": "법률신문",
+      "pubDate": "Wed, 02 Dec 2026 14:35:23 GMT"
     },
     {
       "category": "semiconductor",
@@ -120,22 +336,13 @@
       "pubDate": "Wed, 02 Dec 2026 10:47:19 GMT"
     },
     {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "[경제 오딧세이]신재훈 농진청 농업지능데이터팀장 “AI로 농업 현장 맞춤형 영농상담 지원”",
-      "description": "BBS불교방송 보도",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IVmpfZkZDYWY3cV84ZHRYR3ZPaENHSGd1UUdRSDBVR01UbXEzanVyV2Q2Mm0xNmJWRUZZWFNYWUVmeFh3U2RpanFSUFZqcmdYV0FBVTNabkVBTFpYWjB2MDZyalVDTnljYzdJ?oc=5",
-      "source": "BBS불교방송",
-      "pubDate": "Wed, 02 Dec 2026 10:00:00 GMT"
-    },
-    {
       "category": "realestate",
       "categoryLabel": "부동산",
-      "title": "내년 부동산개발 ‘암운’…데이터센터는 ‘맑음’",
-      "description": "국제신문 보도",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQV9qMnZhc3BOYTJJd2ZXeHhIdE42bGlpSmtONHNVYXNiWnBtam1DaXJUWkpySUs4RXZkVXRMT1RRdkdXSUhpdk9XNGdrV3RCem04Y25IUmNYbVhqM0FFQU55SlVTaG5BV2w4UEM1RFZwdEplam1Id3A2Nkp3TFZra19Taks0dnNKZDRLZzR3?oc=5",
-      "source": "국제신문",
-      "pubDate": "Wed, 02 Dec 2026 09:26:00 GMT"
+      "title": "“종부세 1524만원?” 잠실르엘48평 1주택자 고지서",
+      "description": "문화일보 보도",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uVFRRY291enkxM1hvUHdtMzVLOG9OajhWa2VNN3NGU1FQc0xkYTZqTW5pN2FiaGc2ak5CSm1nUU42WEpaYVhfRzgzb3Nsdy1D?oc=5",
+      "source": "문화일보",
+      "pubDate": "Wed, 02 Dec 2026 09:49:03 GMT"
     },
     {
       "category": "ai",
@@ -147,13 +354,13 @@
       "pubDate": "Wed, 02 Dec 2026 08:40:22 GMT"
     },
     {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "전직 부총리·외교관까지…고양, AI 허브 유치 총력전",
-      "description": "한국경제 보도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BV2FDWUp3cXJFbWlFUjJWcGx6S1ZUMmVUcEVpcWZXaFRpMlBqVTJMSW9XVlctVFVWbzNLeEczWm50Mmw2UjB4ZHhxbi1tTFZ6VXhVMWtBenkzUQ?oc=5",
-      "source": "한국경제",
-      "pubDate": "Wed, 02 Dec 2026 08:35:31 GMT"
+      "category": "exchange-rate",
+      "categoryLabel": "환율",
+      "title": "[표] 외국환율고시표",
+      "description": "매일경제 마켓 보도",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aMC1FYnYwTnpFOWd0T3FXT3NGRUtlQjQtdzlFRWxDMGNkUnFWWDJwQU5GYndiamdaS3YtUnhjZ1VBcXJ3Tjg0Z05ERy1fYjFGakE?oc=5",
+      "source": "매일경제 마켓",
+      "pubDate": "Wed, 02 Dec 2026 08:36:52 GMT"
     },
     {
       "category": "semiconductor",
@@ -165,42 +372,6 @@
       "pubDate": "Wed, 02 Dec 2026 07:51:05 GMT"
     },
     {
-      "category": "realestate",
-      "categoryLabel": "부동산",
-      "title": "안덕수 국세청장 \"자본시장·부동산·민생침해 탈세 엄정 대응\"",
-      "description": "연합뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0tWmcwX0hLYkJDSkZ2MUN1cnBBSVlLQWIyUUYySE1JMlhjcnB2SXdFS3lHM3dveUdCdVFNV19ZWmJ5OG5IYmtXblFtRHlpNFZTSDk5RTZ1dVp5OEXSAWBBVV95cUxOZ1RONkQwVTJzc0xvZkNwRGZwNklCNlJRU2pHSzVfNUhQSkh3cFVQMmNHMlZ4eURTT2p6ZU5UU2ZjVWpLeExEWGhzU1V5X29CdFBMZHBubDJhUUg5cDR2WFU?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Wed, 02 Dec 2026 07:30:00 GMT"
-    },
-    {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "보금자리론 12월 금리 동결‥연 5~5.3% 유지",
-      "description": "MBC 뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPNVpjNUUwZDF5dl9KMXgwdDJKYnVfcWxYOW5EYWNzRDhXZmk1OUhXeGNHYVVQRlpQbmU1WWRMMUU5RmstbkE5X1JSVmtveGM5RG55di1oc0VjMWxGckY4R3FYRVFnb01fWmJMcWNHNFNFSmRn0gF0QVVfeXFMT04xSUVBRmVCVEdRaVFCajZ3OTN6ZlphbW56dE1OWGhjd091MU94ZlFnZ0JXcU9YOHl4V1YwR2RrSjV0WmtsbHNhLWFud2NlZXJOSENwMW1aVDNhTTY4eXBKRzVEUDFZRUNTRF9DbGxKeEozaE4?oc=5",
-      "source": "MBC 뉴스",
-      "pubDate": "Wed, 02 Dec 2026 07:27:50 GMT"
-    },
-    {
-      "category": "semiconductor",
-      "categoryLabel": "반도체",
-      "title": "아마존·구글도 AI 반도체 외부 판매 속도…엔비디아 독주에 도전장",
-      "description": "동아일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HTTVzYi1XRXFSWWR4d0NSZEdMaXRhbWZ3WWVBdDdralo5WWFuN2ZBRExYS1hNTjNNMmh3b1NWbTZhaV96a3BLZERmcnJDc3lsNVNMeXJ5YTNDcHQtMG5PRWJsZ1p1bFhkTEs1Rk9jZDRlTlNJbWfSAWZBVV95cUxQa01IODRCQ3p3d29iSnhhUnNyUnpvTzJ0ZFIweEh6dzlWdUdIVFFGRzBqZFNwUmREczZNTjFuWkphVGVBSmxBbWtoa1pfTlBrbzhaQUNWelNPRGpxY3EyQ0tZaTJDZHc?oc=5",
-      "source": "동아일보",
-      "pubDate": "Wed, 02 Dec 2026 07:05:00 GMT"
-    },
-    {
-      "category": "general",
-      "categoryLabel": "경제 일반",
-      "title": "[항동에서] 인도에서 발견한 바이오경제의 미래",
-      "description": "인천일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43ZkR0aW55YWVBZnY3QkZhdVA1UkxuaS1iQUJyOE9neWl4TG9xaHlzbjBGZkVLamUteklzX1pGY2pkR3ZkdzQ5WXIwQ1M0bmdyMkVCdDhqZEkxbGRxSzJTTkVPRENUZGR1RWxUYzBDNlk?oc=5",
-      "source": "인천일보",
-      "pubDate": "Wed, 02 Dec 2026 07:00:00 GMT"
-    },
-    {
       "category": "exchange-rate",
       "categoryLabel": "환율",
       "title": "[속보]원·달러 환율, 0.1원 오른 1326.2원 마감",
@@ -210,31 +381,13 @@
       "pubDate": "Wed, 02 Dec 2026 06:32:02 GMT"
     },
     {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "12월 보금자리론 금리 동결…연 5.0~5.3%",
-      "description": "머니투데이 보도",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYX09KOTMxN0ZqOFNiandHV0JBVXdDWXkyelhHRVR1WW9CbjhTbGVrRVRjRUJuOG8ybUtxWERYSmFhMzhEd0xkRlNHbEo5ZllIUUZVREJwRHVzVzVJZ3lYV05CbG52TjI2NmFB0gFwQVVfeXFMT1dMa0dJWXRFeW5rajhIWUt5MWNLTFNrdEVvQmlBbmpmTXFXMERkcDlLQWdUWko5OU9CUWluUUgzVE5sWlRnZ2FyX0gwTHJkNDM2Y2xRc3J0MU55TURPTkp2eFhTLUQ3S0RNRDVYUEhHcQ?oc=5",
-      "source": "머니투데이",
-      "pubDate": "Wed, 02 Dec 2026 05:56:37 GMT"
-    },
-    {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "주택금융공사, 12월 보금자리론 금리 동결…연 5.0∼5.3%",
-      "description": "연합뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SbmhPT1FoaEo4MkRJT2hIUFVrZlVXYkJRWVVjVzBjNG9MdlREenMxV0lFQXUyZ0tVbFBoTUd6b28zbjBLQ0JPYlFLc1BkSEFTUF9MX0FoRjk5cFHSAWBBVV95cUxOZnZqeUs2Ry1mQnlmRGZxV2xrVEViVUNyYTR5Z2dMZHM4WmxWNHNhTWFJcGg5ZHBKU2ZWTFdJbjY0WGpmYlFBRmFGcDFtTk5leFdqR0VuYTdSM3c3c24yN2I?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Wed, 02 Dec 2026 05:55:45 GMT"
-    },
-    {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "[기획]AI 호황 속 양극화…\"제조 생태계 사수해야\"",
-      "description": "매일일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NUHE0eHB2bF9XMVhXUUZiX1pGMk9vQlkxMUh4cGpvZG5zeXdKa3hTcmFJdkw5Skd6VGJBNWdQSlZUVVNzTXFMNms0UlNIb0ZlWmctaWRRcVcyeWJXRklZLW1zejY?oc=5",
-      "source": "매일일보",
-      "pubDate": "Wed, 02 Dec 2026 05:49:02 GMT"
+      "category": "realestate",
+      "categoryLabel": "부동산",
+      "title": "임대인협회 “등록임대 세제특례 폐지 부당…헌법소원 추진” [부동산360]",
+      "description": "헤럴드경제 보도",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBUMHNUWGNwdVBnZHRGQkxEMGVuREZmaVVoX19NdXJsUkZOVTktVS0yQ2pYZlBJVFE0cEZFY1M4dDh0UVBKcUhqbHZOQjBxM1JqNVMtUUhB?oc=5",
+      "source": "헤럴드경제",
+      "pubDate": "Wed, 02 Dec 2026 05:59:26 GMT"
     },
     {
       "category": "realestate",
@@ -255,42 +408,6 @@
       "pubDate": "Wed, 02 Dec 2026 05:37:26 GMT"
     },
     {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "경콘진, AI 활용 사회적 경제 기업 검색엔진 개발…우선구매 대상 수상",
-      "description": "프레시안 보도",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Za3k4Z2l1aGVXTlp5QnFRZUlkWWp1S1NVTGhUR1JVYU51SVBTbVhzMG1NT0hCTTZ6ekttUTMzb3RFdEtCcVZvckx3MU5HTGVpRUdCYVJJTEJSeVZLejVBM3k1NDJzX1pJcGQ4?oc=5",
-      "source": "프레시안",
-      "pubDate": "Wed, 02 Dec 2026 04:57:36 GMT"
-    },
-    {
-      "category": "exchange-rate",
-      "categoryLabel": "환율",
-      "title": "일본환율..엔화·원화 동반 약세, 한일 환율 흐름에 쏠리는 시선",
-      "description": "제민일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94Y2pVLVJpR2FERjV1b21TU21VU1daRUc4OUozUUk5SDV2Zm00U2JMM2w1ZVVQUjhSVDl3eVRpaE81ZFhqNWk3SEt3WXVwTXdwSTdJRWF5eTEzLW5JNkZtRlZyRnBIQQ?oc=5",
-      "source": "제민일보",
-      "pubDate": "Wed, 02 Dec 2026 04:37:07 GMT"
-    },
-    {
-      "category": "general",
-      "categoryLabel": "경제 일반",
-      "title": "김정은, '국빈 방중' 이틀째…추가 정상회담·경제 시찰 가능성",
-      "description": "연합뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96eHhmRExaNzBkOFpscE56RExpSTNkcmFvMTZCdC02M1VPV0tESFhPX2dDMVVRSmk4RVBvU3RWSHdzWm80SkVQSUlDay1PRnl4TVlMcnp4U3ZvczDSAWBBVV95cUxOdlptU0pKZkY3OGRwSHJ2bTlZb1ZiamdCWVlfZFJjQ3p6SWxoNjl4S0NuQ3QwWjFoMDExckJSTGhkLVRISXlwR2NkTGxKTUlBdE9jSWlkMnhQdjFYei00anM?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Wed, 02 Dec 2026 03:46:10 GMT"
-    },
-    {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "경남 제조업 '피지컬 AI' 전환 속도 낸다…민생경제 포럼 개최",
-      "description": "CNB뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPcDFpaHFkUlBsbnVGdGd0aHk1Ri1FOWY0Rm8zWDlOTUVNd3dxbjZjSl83V0ZhZE1XbkR3RjNYbV9LREJEUkVGVG5xV0dTNGlaRm5MRlZzakw4VUVXMk9rZWMwMDFzTEpZRXpN?oc=5",
-      "source": "CNB뉴스",
-      "pubDate": "Wed, 02 Dec 2026 03:11:31 GMT"
-    },
-    {
       "category": "exchange-rate",
       "categoryLabel": "환율",
       "title": "환율은 안정됐지만… 소비자물가 석달째 2%대 후반",
@@ -298,33 +415,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWVlJBeXJXMlNGQnFJRHZoUk5hOXRnQzFfMWFvZGN5MkVUQmREQTZlcWxFYzlULWJXS1Qwa3ZkT0hvZjBuaE9aWk16bWlEeUJF?oc=5",
       "source": "문화일보",
       "pubDate": "Wed, 02 Dec 2026 02:43:41 GMT"
-    },
-    {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "국고채 금리 일제히 상승…3년물 장중 연 3.762%",
-      "description": "매일경제 마켓 보도",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WQndCM1ZQSXFSeDc0QnJEbmVYRFpiMW5XTnVrdkt3NVFTOHZVLUd2ZWU4MWFGak1tclMySkpRaDh4dG1qWFhqWmtIYmJzZXZOTlE?oc=5",
-      "source": "매일경제 마켓",
-      "pubDate": "Wed, 02 Dec 2026 02:40:27 GMT"
-    },
-    {
-      "category": "semiconductor",
-      "categoryLabel": "반도체",
-      "title": "삼전닉스 올해 역대급 '돈벼락' 맞았는데…또 날아든 희소식 [테크로그]",
-      "description": "한국경제 보도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WeVBVS09VNklUSHdoMUlOWi12cDdnSU1IamdzWkp6XzM0VHh0WGRvckRVMGR0eWtWMWNsazJsZ2x2Q2RzMTMtTlgwVnNWXzMxSmpTWkFrVmFHdw?oc=5",
-      "source": "한국경제",
-      "pubDate": "Wed, 02 Dec 2026 02:24:05 GMT"
-    },
-    {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "10년 국채선물, 美 금리 급등 충격에 반빅 가까이 급락 출발",
-      "description": "연합인포맥스 보도",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAtVjNkeVlCWmxwRi1Fek1xY2hkZVEzWk01TGdHWU1oUUdmRUxFcWlWcU45OG5XcER5a0J2LUY1cEhHdDJjRGREa0dfM0h5RThXdzB6R3EtdlpjdDQwYXhiYk1OZHJJbXBjd2tvVUpKbGnSAXRBVV95cUxOSjcyUElFREE1NnNmUFhFWXp5TXVpT3JsR19IQ0lNRzVnRURSSDBwQVRJYmQ0Tmk5TDA4a1hkcVdsY3Zwck9NOHphZVV1OVJ3R3lBRmRnRTRoVWxaTGt6N3ZvMFFMeFRfdlNfYUptUy1oUnBXRQ?oc=5",
-      "source": "연합인포맥스",
-      "pubDate": "Wed, 02 Dec 2026 01:46:01 GMT"
     },
     {
       "category": "exchange-rate",
@@ -336,24 +426,6 @@
       "pubDate": "Wed, 02 Dec 2026 01:27:11 GMT"
     },
     {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "파주 평화경제특구 지정 준비 속도…AI 데이터센터와 산업 연계 모색",
-      "description": "인천일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9SdVNlS1lhNzd5SmpyLVVvV01jYldlUEQwcVFYbzVJNG45RUdNdTdQVVJ6anF0cjVUSndXTWhsWHZxcVRaRWJhQk9ybXJoU1Z0WFJhd2plbDZ6dnVqTmhKM0hCNEl0NVNtdXhKM2JiYjU?oc=5",
-      "source": "인천일보",
-      "pubDate": "Wed, 02 Dec 2026 00:55:00 GMT"
-    },
-    {
-      "category": "ai",
-      "categoryLabel": "AI",
-      "title": "한·대만 50차 경제협력위원회…AI·반도체 공급망 협력 논의",
-      "description": "연합뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KMWhiQVZVOFNEQmtIQjR1T252czI1Mnp4emFfZWZIa2UwUUE5bWk3ZUxnSmpiclI2T2NtWVdiRC10cDRPSU1BMUpBcTh3a0wteDZ2T0dNeXBVQkXSAWBBVV95cUxQZFRnM3RSRHc4TkpWTWZOMGRETkJrWmtIMms2U1Y0S1NZeWFiME9fOTFQM3hYVGx2YTZSTnFmaE1RcmVSRFoyUXRyNGlwU3ltakY1RUVWOE9VX3JUSTBjTGU?oc=5",
-      "source": "연합뉴스",
-      "pubDate": "Wed, 02 Dec 2026 00:30:00 GMT"
-    },
-    {
       "category": "general",
       "categoryLabel": "경제 일반",
       "title": "어려운 시기 경제단체 역사에 큰 발자취… 그 헌신 잊지 않겠습니다[추모합니다]",
@@ -363,13 +435,13 @@
       "pubDate": "Wed, 02 Dec 2026 00:19:48 GMT"
     },
     {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "미국 국채금리 일제히 상승‥10년물 5% 다시 돌파",
-      "description": "MBC 뉴스 보도",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uSHl2dGhxSU9sZnlMX3l1RWhyV21hNGZsOVhSelM3RlV6QzlBSnItTDJmelkzS29yQnMxc3JBVHAxMWlWQTBabnJCczNvcDZkYWFZLVd6MzhUVnFmZUF0ZV9RVXZ2eVRJZWhLRFdLSUZ6SEFz0gF0QVVfeXFMUEJDUUhSdzE2MnFHdEZnWXpobU5DTjVna2VOTkVCSDRBVHNsMFdyUk9JRkxxNEhBMVByczBjWFFMcXRtRjdjSnZoWVZhY3lHWlI1WlE2S1Fib1h3UlpnekdpOUU0R2djSGQzQjlULS1WYzNJRXk?oc=5",
-      "source": "MBC 뉴스",
-      "pubDate": "Wed, 02 Dec 2026 00:10:55 GMT"
+      "category": "general",
+      "categoryLabel": "경제 일반",
+      "title": "시진핑 “국경 연결 인프라 건설” 김정은 “경제교류 진전 뚜렷”",
+      "description": "한겨레 보도",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DVGpHTG95dEhwbkVBa3FDa2EtcmRGWlNhYVJHM3dNYTRZdm9jalI2RUJ3ZFp4RXhuQTZuWWRtdWpIN2t4MG9QMExlRzRDWTVObkJuVC16dkNUOUMyYnNLTUJlbEtzMVgycTBycG5tekRwUlVL?oc=5",
+      "source": "한겨레",
+      "pubDate": "Wed, 02 Dec 2026 00:06:00 GMT"
     },
     {
       "category": "interest-rate",
@@ -381,15 +453,6 @@
       "pubDate": "Tue, 01 Dec 2026 23:39:12 GMT"
     },
     {
-      "category": "interest-rate",
-      "categoryLabel": "금리",
-      "title": "李 대통령 “금리 조정 불가피”…채권시장, 발언 파장 예의주시 [Pick코노미]",
-      "description": "서울경제 보도",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aeUJiUklhNFdpdEtTTmd5Z3FrRm5HQ0IwTU9xVUhVSG8yX0pCbnh4bjhkMGdmUG1NMW5pOF91OEx6N3FIc0VUQXhEanBnVV9fOWfSAVNBVV95cUxOM2NONlRSSExmTUVaSVMyNU5aaHJ2c0FERDQ5aTRvQk85NTFRVWV4emlDRi14c040WC1rUkdiSVR6cUlJT09DTVFSTkh1ZkM2NnJKdw?oc=5",
-      "source": "서울경제",
-      "pubDate": "Tue, 01 Dec 2026 21:30:04 GMT"
-    },
-    {
       "category": "exchange-rate",
       "categoryLabel": "환율",
       "title": "근로자 임금 20배 올렸더니 쌀값 5.5배, 환율 7배…북한에 무슨 일이?",
@@ -397,42 +460,6 @@
       "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uYTBRYURRT3F3UTdWaWZUVFo3U3hkV1VlODZSbWlmMXh4clBsY2ZjbE9aQkhvdUZmUFFRTmptWDVaY19kTnd1V0xScWR0ZGoyMTYzdml6MkF3Z9IBX0FVX3lxTE5rdFdLb2ppNXFWWWZXOTN6MlNYQ2VXdVk2U0ZsNW1RQ09NSFJ6LXRKclc4d2FJbENXRFVaUDVTYTl0clBFN2ZlRjVaVGs4dWJBcXF1R185d0tFVFdoQzRz?oc=5",
       "source": "경향신문",
       "pubDate": "Tue, 01 Dec 2026 21:00:00 GMT"
-    },
-    {
-      "category": "realestate",
-      "categoryLabel": "부동산",
-      "title": "잠실르엘 48평 1주택자 종부세 공개···고지서에 찍힌 금액은?",
-      "description": "뉴시스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zUVhUVGF5UUtja2NMVXFlT0p1bTlyUU5XZ21DazJvRmQwSGVTZ0pRWjJRb0NZemg0bTNOOFVHc2JBc3lnMlBfZ2ZpaEIxa2Q3dGp3cFEtSjhRM1NlTHZMLdIBeEFVX3lxTE1mek96dVRiVG9BVzhkNTJmUDRCX2ljdXdsUjh3ekZtcWhnMDd1YzBHT3Y5UTcxNmQ2QnRheHdoVEZYcXpJUFlrdG9pME1hdHd0aGZRdGdJRFg4TmZXdzVoa2JMZ1NiSHE4NWx0c0tXQ0pDQVcwNGhnRA?oc=5",
-      "source": "뉴시스",
-      "pubDate": "Tue, 01 Dec 2026 19:30:00 GMT"
-    },
-    {
-      "category": "realestate",
-      "categoryLabel": "부동산",
-      "title": "부동산 버블 붕괴 대비보다 더 급한 것 [세상읽기]",
-      "description": "한겨레 보도",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOLVVCX1NMRFdHR3hFTHA5Z0dlejg3Sk1lSVhLbUlsaXc5RGhORVB4LUNOSjJacGY0UmZPbk1nLTVMbUVMcGZiTmdxUGtjLU5XXzBNN1VFUWJrOFEtNU1qR0lza0hHdw?oc=5",
-      "source": "한겨레",
-      "pubDate": "Tue, 01 Dec 2026 09:58:00 GMT"
-    },
-    {
-      "category": "exchange-rate",
-      "categoryLabel": "환율",
-      "title": "[올댓차이나] 위안화 환율, 1개월 만에 최고치…일시 1달러=6.6474위안",
-      "description": "뉴시스 보도",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9CQ2kxZVJmeEpEOVdMV0Y5SjBvU1VBeVhwMWJOc0lLUHA5LVBPT1FMb3NMN3ZDQmhsN3ItZWVCakFzYTRFanhZTWdBTFFxYkZuQS15dVBuUXZwekVUZ3JyTtIBeEFVX3lxTFBIU1pOd3ZmUDlFUWlhU2ZoMWYtaG1vZkRYVG5adk1vaWRQLWNnSWVXbEpDamhDcEdhc0tJRV9FUUh6RGdOY0UtT3FaM0RfTEFDUXVoOUQ1SHN0RlpubTNWZVhFUVRDeW5tWGt6SHdiNFZvdUgtRXdjVQ?oc=5",
-      "source": "뉴시스",
-      "pubDate": "Tue, 01 Dec 2026 08:47:01 GMT"
-    },
-    {
-      "category": "semiconductor",
-      "categoryLabel": "반도체",
-      "title": "성큼 다가온 반도체 겨울 … 낸드 가격 23개월만 하락, D램 상승폭도 꺾여",
-      "description": "뉴데일리 경제 보도",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xVXhVdjBjcWo0aEtJa1ZjM2JTcGY4SlJyc3Y0SHBrVWtaWnM3cXdpUlQyQktkNjN2RWd2dHBESGFrMlpKem5mSVFaNndFaDNuR3FHX0xyaUZ3UnBrNHZEV3lhc1lRTkFwRjEyX2ctVHl0bkxOWFBfQU03SdIBgAFBVV95cUxOX21YSEsxa2Z3MWYwSWVta1JKZllIR3RwRWlKamRPcjYyaWpfUGxOdkVXU19QeG5rQkcwZDZwbUZYR25IYnYxU01qSUFJX0RrQk5jM1JuUm5KOXVtSUdVcVRjZ0RUbERoeXQtRDhnU2pONWIteVJmd0V6OEVXdUdsQw?oc=5",
-      "source": "뉴데일리 경제",
-      "pubDate": "Tue, 01 Dec 2026 08:45:00 GMT"
     },
     {
       "category": "semiconductor",
@@ -444,13 +471,13 @@
       "pubDate": "Tue, 01 Dec 2026 07:30:00 GMT"
     },
     {
-      "category": "realestate",
-      "categoryLabel": "부동산",
-      "title": "李대통령 부동산 등기정보 국민에 공개…법원 수입 줄면 정부가 지원",
-      "description": "아주경제 보도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DYVZiaWlscmZ1Rlpib1ZSQTVQZ3NsRTFOYi1SRmlsWmxja2R2SHNfV09ET0JPcmMzbkx2VGpNQlhUbHhDZTJCVXM0VktXTjV5VmtjejVYNmQzZ9IBWEFVX3lxTE5haHM4V0xFU0hIOGRBU0hrUk45RHBEXzQwUVNONWFUempJOFd4NExHVnVNNVBDWXBDTnMwMnNvRFpLaEZhZ1BxRWhvWUNPZFhybHBEQzRCeEU?oc=5",
-      "source": "아주경제",
-      "pubDate": "Tue, 01 Dec 2026 06:07:29 GMT"
+      "category": "interest-rate",
+      "categoryLabel": "금리",
+      "title": "AI 거품론에도 금리 올린 한은에 블룸버그 “대담한 베팅, 통할지도”",
+      "description": "세계일보 보도",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4xR3dYVnNsOC1zdk1EajVXRDBmbFdGRVBNNWxfQWtFMWtkeTMyTjBGbm9vdGFOM0hPcGdBUGdRY3k5al92NW9IcWdseWEteWQ1MmVNNUlRdU3SAVRBVV95cUxQQjJ0S3ZQNlZoZ0NubWROVF9kakpqSnZjM2R2SEJENzNSTW1QRlY5cS1PeEZ5Nk1WZmxGNnVZLTl0Q0lXaDJaQWJ1VGNTalVLdHAxRmc?oc=5",
+      "source": "세계일보",
+      "pubDate": "Tue, 01 Dec 2026 04:55:05 GMT"
     },
     {
       "category": "realestate",
@@ -460,15 +487,6 @@
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTalZHYjN3cUFJTWdsQW1hYl9EOVJ6Tk9QM0ZLRzZLbUNBeFdpbjNyMDVXaVllRVJsQi1yeDA0eFgzSnFnNmdRdkJYOFlYcExONFF3YVFGZG1EQ0FhbG9mMDl5Q0tEZWdwTk1DY1BlUWE?oc=5",
       "source": "연합인포맥스",
       "pubDate": "Tue, 01 Dec 2026 03:16:00 GMT"
-    },
-    {
-      "category": "exchange-rate",
-      "categoryLabel": "환율",
-      "title": "北 물가·환율 계속 급등…한은 \"북한식 가격 통제가 원인\"",
-      "description": "조선일보 보도",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd2djZ2lzWWZONTZ5RGNSY1JmbWxuWTRMdVlNc1Q3cHFnQnN4bGdDQVdQaTVqc1dyTHdIdWVHNE9IRFp0bzJodEJNWHkwNVJIRFZoeFo0UkRHbnJ1UU81UlFlZFBRMnZNOEJ4YjhRNGFrOWZuZGNhZGIycTF6NUlhOUJMRDVmb0NGSkFEdVZB?oc=5",
-      "source": "조선일보",
-      "pubDate": "Tue, 01 Dec 2026 03:09:16 GMT"
     },
     {
       "category": "realestate",
@@ -489,22 +507,13 @@
       "pubDate": "Tue, 01 Dec 2026 03:01:00 GMT"
     },
     {
-      "category": "general",
-      "categoryLabel": "경제 일반",
-      "title": "2027년 국내 경제·산업 전망",
-      "description": "kpmg.com 보도",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zOEF5dnM2M0QxN2doaExJQmVFZmZia2pqanFfeGNHdlRKM1ZRWXRKWUFYMjdVZGl0d3ZUU2NBdkQ2RldGcENvVkNMRU90aXVDd2NZTlFrZDVHZWVNSmhWbFpXR2o4bV90Y0F5RXVIc3FOdw?oc=5",
-      "source": "kpmg.com",
-      "pubDate": "Tue, 01 Dec 2026 01:45:42 GMT"
-    },
-    {
-      "category": "exchange-rate",
-      "categoryLabel": "환율",
-      "title": "바이오 덮친 원화 강세…셀트리온 3분기 외환손실 4328억",
-      "description": "데일리팜 보도",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1VzU3YXpxWFR3d1ljQ1ZHZnhxOUd6SlRBSUZ6cGpnSjVpWExYekdkckxyU01DZUdKVkl3aWFTbkkxN3RUcUFVWU10UlZFZ1dsZGI4U3Z3?oc=5",
-      "source": "데일리팜",
-      "pubDate": "Mon, 30 Nov 2026 21:00:56 GMT"
+      "category": "ai",
+      "categoryLabel": "AI",
+      "title": "BTS 제이홉도 찾은 상파울루의 오늘…미식·AI·경제 잇는 한인들",
+      "description": "연합뉴스 보도",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QXzRqSDNFSDBmX0E5NU5XdXptUnlJeXFyb3lIVEsyd19YSGx6UlFCNmFESTBFNkZ0YmIxNWhKYTV1NzVSNGhEYXlqT0wxc21feXYxS2M1MndqdTDSAWBBVV95cUxOdVJhaWc1ck9hUUdUOERndmNPaGx4cEY3VWRhWklLckdpOGktcFZRekVfdnU2OERzaDZrVFYxNlh2eF8tSTd0a1hLRUNGeWR2RDBkTXU1RnN6ak9ab3B4ZS0?oc=5",
+      "source": "연합뉴스",
+      "pubDate": "Tue, 01 Dec 2026 00:09:43 GMT"
     },
     {
       "category": "interest-rate",
@@ -518,29 +527,11 @@
     {
       "category": "general",
       "categoryLabel": "경제 일반",
-      "title": "돈 펑펑 쓰던 '사우디 왕세자' 이럴 줄은…'쇼크' 덮쳤다",
-      "description": "한국경제 보도",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaYXZzWjNYaTVqUWVobEtoYVFtbmNBdkljOGktTlZDNlZwZ0dDQ1hYOWtnQVFOM1d6UlZEcld6UmhMNGRDRk9yTF9VM1BMSHBUamY1aDZpSFFtZw?oc=5",
-      "source": "한국경제",
-      "pubDate": "Mon, 30 Nov 2026 08:42:08 GMT"
-    },
-    {
-      "category": "general",
-      "categoryLabel": "경제 일반",
       "title": "\"K-보너스? 경제 실패에 분노한 국민에 '마취제' 놓는 값싼 정치\"",
       "description": "뉴데일리 보도",
       "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRZ3dldnc5dEV4cWFaZlpla01WT1cteTVyNEtjNDgtT1VVM3djdFM0aTRMUVhzTFRBS3Iyd3dtc3dwdF9GUUptekRlUzQ2dWNhV3p4dkxLRHRvRnpKUkJfMXhQdHJxbzE2dzNQVzRHeTNMRkJZTl8tenA4WdIBgAFBVV95cUxNblNnWFhLREpnMGhwS1lRYVRIS1ExcU5UVzdCNzVCS3JDaGtXMFJYaHd6NWZ0RW5HNTNYUC1TTDBYYXJDQUhDSV8wNVJlN1pESzNHUWtwdWFyTmpBRGhZUFZTazRSSThRZ3ctUzZqRHlkM0NzVTAyOUMzdUoyUy1mbg?oc=5",
       "source": "뉴데일리",
       "pubDate": "Mon, 30 Nov 2026 08:36:00 GMT"
-    },
-    {
-      "category": "realestate",
-      "categoryLabel": "부동산",
-      "title": "타임월드 매각 불발…알짜 부동산은 팔고, 안방 '대전' 마저 내준 한화그룹",
-      "description": "인베스트조선 보도",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTFpQdTE5cUhiNXpTVlNuRy1YT1RpRDFCZEJCdjQ4bnhybVZKakc4QUtha2RtcDJzbWlMMTM4QjFqUURFSWQ0UkY3WnlQNlNENlVzZWU5R3c0S3drdExLdXFfZUNyblY4R2ZCb251UXc3MG5VeHUtRW1pUllhNG1Nbm9Rdw?oc=5",
-      "source": "인베스트조선",
-      "pubDate": "Mon, 30 Nov 2026 06:04:00 GMT"
     }
   ]
 }
